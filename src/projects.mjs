@@ -175,6 +175,24 @@ export const projects = [
     }
   },
   {
+    slug: 'farm-wars', menuOnly: true, cat: 'games', image: 'shots/farm-wars', kind: 'shot',
+    live: 'https://rinrithyreach.github.io/farm-wars/', repo: 'https://github.com/rinrithyreach/farm-wars',
+    tags: ['JavaScript', 'Canvas', 'Firebase'],
+    title: { en: 'Uncle Farm Wars', km: 'ពូសុខ ការពារចម្ការ' },
+    card: {
+      en: 'A farm-defence game in Khmer: plant, harvest and sell by day, then drive wild animals off the crops by night, alone or with up to three friends.',
+      km: 'ហ្គេមការពារចម្ការជាភាសាខ្មែរ៖ ពេលថ្ងៃដាំ ប្រមូល និងលក់ផល ពេលយប់ដេញសត្វព្រៃចេញពីដំណាំ លេងម្នាក់ឯង ឬជាមួយមិត្តរហូតដល់បីនាក់។'
+    },
+    need: {
+      en: 'Few games speak Khmer or look like the Cambodian countryside. This one has sugar palms, kramas and Kampot pepper, and opens in the browser with nothing to install.',
+      km: 'ហ្គេមជាភាសាខ្មែរ ឬមានទេសភាពស្រុកស្រែខ្មែរ នៅមានតិច។ ហ្គេមនេះមានដើមត្នោត ក្រមា និងម្រេចកំពត ហើយលេងក្នុងកម្មវិធីរុករកដោយមិនបាច់ដំឡើង។'
+    },
+    built: {
+      en: ['Seven crops to grow and sell, from rice to Kampot pepper and durian', 'Eleven kinds of animal that raid the farm, and twelve weapons to drive them off', 'Fences, guard dogs, beehives and watchtowers from the market', 'Rooms for up to four players, joined with a 6-digit code or a link', 'Accounts that save the farm automatically and continue it on any device', 'Touch and keyboard controls, with every drawing and sound made in code'],
+      km: ['ដំណាំ 7 មុខសម្រាប់ដាំ និងលក់ ចាប់ពីស្រូវ ដល់ម្រេចកំពត និងធុរេន', 'សត្វ 11 ប្រភេទដែលចូលបំផ្លាញចម្ការ និងអាវុធ 12 មុខសម្រាប់ដេញវា', 'របង ឆ្កែយាម សំបុកឃ្មុំ និងប៉មយាម ទិញពីផ្សារ', 'បន្ទប់លេងរហូតដល់ 4 នាក់ ចូលតាមលេខកូដ 6 ខ្ទង់ ឬតំណ', 'គណនីដែលរក្សាទុកចម្ការដោយស្វ័យប្រវត្តិ ហើយលេងបន្តបានលើគ្រប់ឧបករណ៍', 'លេងដោយប៉ះអេក្រង់ ឬក្តារចុច ហើយរូបគំនូរ និងសំឡេងទាំងអស់បង្កើតដោយកូដ']
+    }
+  },
+  {
     slug: 'num2text', menuOnly: true, cat: 'games', image: 'shots/num2text', kind: 'shot',
     live: 'https://rinrithyreach.github.io/num2text/', repo: 'https://github.com/rinrithyreach/num2text',
     tags: ['JavaScript', 'HTML', 'CSS'],

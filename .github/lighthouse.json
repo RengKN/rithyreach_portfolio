@@ -1,0 +1,22 @@
+{
+  "ci": {
+    "collect": {
+      "startServerCommand": "node tools/serve.mjs",
+      "startServerReadyPattern": "Open http",
+      "numberOfRuns": 1,
+      "url": [
+        "http://127.0.0.1:8080/rithyreach_portfolio/",
+        "http://127.0.0.1:8080/rithyreach_portfolio/km/",
+        "http://127.0.0.1:8080/rithyreach_portfolio/projects/ministry/"
+      ]
+    },
+    "assert": {
+      "assertions": {
+        "categories:accessibility": ["error", { "minScore": 0.95 }],
+        "categories:seo": ["error", { "minScore": 0.9 }],
+        "categories:best-practices": ["warn", { "minScore": 0.9 }],
+        "categories:performance": ["warn", { "minScore": 0.8 }]
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+name: Check site
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: '0 2 * * 1' # every Monday, to catch project links that have died
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pages:
+    name: Pages and internal links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node tools/build.mjs --check
+      - run: node tools/check-links.mjs
+  external:
+    name: Links to other websites
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node tools/check-links.mjs --external
+  lighthouse:
+    name: Lighthouse
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npx --yes @lhci/cli@0.18 autorun --config=.github/lighthouse.json

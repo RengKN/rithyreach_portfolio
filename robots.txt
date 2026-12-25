@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rinrithyreach.github.io/rithyreach_portfolio/sitemap.xml
